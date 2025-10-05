@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripMate - Explore with Local Guides</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">TripMate</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#localGuides">Local Guides</a></li>
+      <li><a href="#photoUpload">Photo Upload</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="section hero">
+    <h1>Discover Hidden Gems with Local Guides</h1>
+    <p>Explore both popular and lesser-known destinations with trusted local guides.</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search destinations...">
+      <button id="searchBtn">Search</button>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations" class="section">
+    <h2>Popular & Hidden Destinations</h2>
+    <div id="placesGrid" class="grid"></div>
+  </section>
+
+  <!-- Local Guides Section -->
+  <section id="localGuides" class="section local-guides">
+    <h2>Why Local Guides Matter</h2>
+    <p>Local guides are the heart of authentic travel experiences. They help visitors explore hidden gems, navigate small tourist places, and share the true culture and history of their region.</p>
+    <div class="guide-benefits">
+      <div class="benefit">
+        <h3>🌟 Expert Knowledge</h3>
+        <p>Guides know the best spots, shortcuts, and insider tips that travelers would otherwise miss.</p>
+      </div>
+      <div class="benefit">
+        <h3>🤝 Mutual Benefits</h3>
+        <p>Travelers get authentic experiences, and guides earn by sharing their knowledge.</p>
+      </div>
+      <div class="benefit">
+        <h3>📍 Cultural Connection</h3>
+        <p>Visitors learn about local traditions, cuisine, and stories from someone who lives there.</p>
+      </div>
+    </div>
+
+    <!-- Become a Guide Form -->
+    <h3>Register as a Guide</h3>
+    <form id="guideForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Your Location" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <!-- Photo Upload Section -->
+  <section id="photoUpload" class="section">
+    <h2>Upload Your Travel Photos</h2>
+    <form id="photoForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="text" placeholder="Destination Name" required>
+      <input type="url" placeholder="Photo URL" required>
+      <button type="submit">Upload Photo</button>
+    </form>
+    <h3>Pending Photos (For Developer Approval)</h3>
+    <div id="pendingPhotos" class="grid"></div>
+    <h3>Approved Photos</h3>
+    <div id="approvedPhotos" class="grid"></div>
+  </section>
+
+  <!-- Weather Section -->
+  <section id="weather" class="section weather">
+    <h2>Check Weather</h2>
+    <input type="text" id="cityInput" placeholder="Enter City">
+    <button id="weatherBtn">Get Weather</button>
+    <div id="weatherResult"></div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="section reviews">
+    <h2>Traveler Reviews</h2>
+    <div id="reviewsGrid" class="grid"></div>
+    <form id="reviewForm">
+      <input type="text" id="reviewName" placeholder="Your Name" required>
+      <textarea id="reviewText" placeholder="Write a review..." required></textarea>
+      <button type="submit">Add Review</button>
+    </form>
+  </section>
+
+  <!-- Tips Section -->
+  <section id="tips" class="section tips">
+    <h2>Travel Tips</h2>
+    <ul>
+      <li>📝 Always carry a copy of your ID and travel documents.</li>
+      <li>💧 Stay hydrated during trips.</li>
+      <li>📍 Ask local guides for hidden gems.</li>
+      <li>🌦️ Check weather updates before planning your day.</li>
+      <li>📸 Respect local culture while taking photos.</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 TripMate. Connecting travelers with authentic local experiences.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
